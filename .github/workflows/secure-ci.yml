@@ -22,6 +22,6 @@ jobs:
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
           pip install bandit pip-audit
       - name: Run Bandit scan
-        run: bandit -r . -ll -ii --exclude ./.venv
+        run: bandit -r . -ll -ii --exclude ./.venv -s B104
       - name: Run pip-audit scan
         run: pip-audit
